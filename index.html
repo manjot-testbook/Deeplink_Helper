@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script>
+    const p = new URLSearchParams(window.location.search);
+    const course = p.get("c");
+    const lesson = p.get("l");
+    window.location = `testbook://tbapp/course/${course}/lesson/${lesson}`;
+  </script>
+</head>
+<body>
+  <p>Opening Testbook app… <a id="fb"></a></p>
+  <script>
+    document.getElementById("fb").href = window.location.href;
+    document.getElementById("fb").textContent = "tap here if it didn't open";
+  </script>
+</body>
+</html>
